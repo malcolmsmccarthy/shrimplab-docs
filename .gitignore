@@ -1,0 +1,18 @@
+# Allowlist model: ignore everything, then re-include only what is published.
+*
+
+# Re-include the published files and this ignore file itself.
+!.gitignore
+!README.md
+!LICENSE
+!SL-DOC-*.redacted.md
+
+# Belt-and-suspenders: never, under any circumstance, these.
+*.docx
+*.doc
+redact.py
+*.bak
+*.bak2
+# Withheld documents (SL-DOC-008 Rev B, section 6): bill of materials and backend infrastructure.
+SL-DOC-002*
+SL-DOC-007*
